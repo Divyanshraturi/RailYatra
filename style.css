@@ -1,0 +1,522 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f7fb;
+    color: #172b4d;
+}
+
+
+
+.top-header {
+    background: white;
+    min-height: 90px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    font-size: 42px;
+}
+
+.brand h1 {
+    font-size: 30px;
+    color: #123c75;
+}
+
+.brand h1 span {
+    color: #f58220;
+}
+
+.brand p {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #65748b;
+    margin-top: 3px;
+}
+
+.header-links {
+    display: flex;
+    gap: 22px;
+}
+
+.header-links a {
+    text-decoration: none;
+    color: #173c70;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.header-links a:hover {
+    color: #f58220;
+}
+
+
+
+.navbar {
+    background: #123c75;
+    padding: 0 7%;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    min-height: 48px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.nav-menu a:hover {
+    color: #ffb547;
+}
+
+
+
+.hero {
+    min-height: 620px;
+    padding: 65px 7%;
+    position: relative;
+    background:
+    linear-gradient(90deg, rgba(5,25,55,.85), rgba(5,25,55,.25)),
+    url('https://i.pinimg.com/736x/69/c2/7e/69c27e5e41bc70ac8a7bad72bc3c6681.jpg')
+    center/cover;
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    margin-bottom: 35px;
+}
+
+.hero-content h2 {
+    color: #ffb547;
+    font-size: 16px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    line-height: 1.3;
+}
+
+.hero-content p {
+    margin-top: 12px;
+    font-size: 15px;
+}
+
+
+
+.booking-card {
+    background: white;
+    max-width: 1000px;
+    padding: 28px;
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.2);
+    position: relative;
+}
+
+.booking-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #e1e6ee;
+    padding-bottom: 18px;
+    margin-bottom: 22px;
+}
+
+.booking-title h2 {
+    font-size: 22px;
+    color: #123c75;
+}
+
+.booking-title span {
+    color: #f58220;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    color: #51627b;
+    margin-bottom: 9px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    height: 45px;
+    border: 1px solid #cdd6e2;
+    padding: 10px;
+    border-radius: 4px;
+    background: white;
+    color: #243b5b;
+    outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-color: #1765b5;
+}
+
+.options {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+.options label {
+    font-size: 12px;
+    color: #42536c;
+}
+
+.options input {
+    accent-color: #123c75;
+}
+
+.search-btn {
+    background: #f58220;
+    border: none;
+    padding: 15px 32px;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-btn:hover {
+    background: #d96a0c;
+}
+
+.demo-note {
+    margin-top: 15px;
+    font-size: 10px;
+    color: #8792a3;
+}
+
+
+
+.services {
+    padding: 65px 7%;
+}
+
+.services h2,
+.popular h2 {
+    text-align: center;
+    color: #123c75;
+    font-size: 27px;
+    margin-bottom: 35px;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 28px 15px;
+    border-radius: 7px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.05);
+    transition: .3s;
+    border-bottom: 3px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    border-color: #f58220;
+}
+
+.service-card span {
+    font-size: 35px;
+}
+
+.service-card h3 {
+    color: #123c75;
+    font-size: 16px;
+    margin: 12px 0 7px;
+}
+
+.service-card p {
+    color: #78869a;
+    font-size: 12px;
+}
+
+
+.announcement {
+    background: #e9f1fc;
+    margin: 10px 7%;
+    padding: 20px;
+    border-left: 5px solid #f58220;
+}
+
+.announcement-title {
+    font-weight: 700;
+    color: #123c75;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.announcement p {
+    font-size: 13px;
+    color: #596a80;
+}
+
+
+
+.popular {
+    padding: 65px 7%;
+}
+
+.train-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.train-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,.07);
+    transition: .3s;
+}
+
+.train-card:hover {
+    transform: translateY(-6px);
+}
+
+.train-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.train-details {
+    padding: 22px;
+}
+
+.train-details h3 {
+    color: #123c75;
+    margin-bottom: 9px;
+}
+
+.train-details p {
+    color: #78869a;
+    font-size: 13px;
+    margin-bottom: 17px;
+}
+
+.train-details span {
+    font-size: 10px;
+    font-weight: 700;
+    color: #f58220;
+}
+
+
+.tourism {
+    min-height: 350px;
+    padding: 75px 10%;
+    background:
+    linear-gradient(90deg, rgba(7,28,59,.9), rgba(7,28,59,.3)),
+    url('https://www.exploreourindia.com/backend/web/images/blog/1213_best-places-to-visit-in-india.webp')
+    center/cover;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.tourism-content {
+    max-width: 550px;
+}
+
+.tourism-content > p:first-child {
+    color: #ffb547;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.tourism-content h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.tourism-content p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.tourism-content a {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #f58220;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+
+footer {
+    background: #102e57;
+    color: white;
+    padding: 50px 7% 20px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-content h2 {
+    color: #ffb547;
+    margin-bottom: 12px;
+}
+
+.footer-content h3 {
+    margin-bottom: 17px;
+    font-size: 15px;
+}
+
+.footer-content p {
+    color: #c2d0e1;
+    font-size: 13px;
+}
+
+.footer-content a {
+    display: block;
+    color: #c2d0e1;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-content a:hover {
+    color: #ffb547;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #355071;
+    padding-top: 20px;
+    color: #aebed2;
+    font-size: 12px;
+}
+
+
+
+@media(max-width: 900px) {
+
+    .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .service-grid,
+    .train-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-menu {
+        gap: 18px;
+        padding: 12px 0;
+    }
+}
+
+@media(max-width: 600px) {
+
+    .top-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .header-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .navbar {
+        padding: 10px 5%;
+    }
+
+    .nav-menu {
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 45px 5%;
+    }
+
+    .hero-content h1 {
+        font-size: 30px;
+    }
+
+    .booking-card {
+        padding: 18px;
+    }
+
+    .form-grid,
+    .service-grid,
+    .train-grid,
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-title {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .tourism-content h2 {
+        font-size: 27px;
+    }
+
+    .options {
+        flex-direction: column;
+    }
+}
