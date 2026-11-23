@@ -96,18 +96,15 @@ body {
     color: #ffb547;
 }
 
-
-
 .hero {
     min-height: 620px;
     padding: 65px 7%;
     position: relative;
     background:
     linear-gradient(90deg, rgba(5,25,55,.85), rgba(5,25,55,.25)),
-    url('https://i.pinimg.com/736x/69/c2/7e/69c27e5e41bc70ac8a7bad72bc3c6681.jpg')
+    url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEWOGNliz3UdRNWTJiS87jOSupDS7Ln0Pv_3G4J19QOg&s=10')
     center/cover;
 }
-
 .hero-content {
     position: relative;
     color: white;
