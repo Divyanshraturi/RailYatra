@@ -1,2 +1,2 @@
 # RailYatra
-Lean and Fun !!
+Lean and Fun !
